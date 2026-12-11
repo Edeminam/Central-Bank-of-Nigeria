@@ -1992,3 +1992,18 @@ button.cal-day:hover, .cal-day.is-focus { filter: brightness(1.12); transform: s
 .cp-table th:first-child, .cp-table td:first-child { padding-left: .9rem; }
 .cp-table th[scope=row] { min-width: 7.5rem; }
 .cp-table td:nth-child(6) { min-width: 7rem; }
+/* RTGS table on phones: each month becomes a compact stacked row, exact figures kept */
+@media (max-width: 640px) {
+  .rtgs-table .table-scroll { max-height: none; overflow: visible; }
+  .rtgs-table table, .rtgs-table tbody { display: block; }
+  .rtgs-table thead { display: none; }
+  .rtgs-table tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .75rem; padding: .75rem .9rem; border-bottom: 1px solid #edf1ee; }
+  .rtgs-table tbody tr:last-child { border-bottom: 0; }
+  .rtgs-table tbody th, .rtgs-table tbody td { padding: 0; border: 0; }
+  .rtgs-table tbody th { grid-column: 1 / -1; margin-bottom: .15rem; }
+  .rtgs-table tbody td[data-label] { display: contents; }
+  .rtgs-table tbody td[data-label]::before { content: attr(data-label); font-size: .78rem; color: var(--cbn-muted); text-align: left; }
+}
+@media (max-width: 640px) {
+  .rtgs-table tbody td[data-label] { display: flex; grid-column: 1 / -1; justify-content: space-between; align-items: baseline; gap: 1rem; }
+}

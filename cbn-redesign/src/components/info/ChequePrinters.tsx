@@ -46,7 +46,7 @@ function parse(html: string) {
 function Period({ text }: { text: string }) {
   const parts = text.split(/\s*-\s*/)
   const fmt = (s: string): ReactNode[] =>
-    s.split(/(\d+)\s*(st|nd|rd|th)\b/).reduce<ReactNode[]>((out, bit, i, arr) => {
+    s.split(/(\d+)\s*(st|nd|rd|th)(?![a-z])/).reduce<ReactNode[]>((out, bit, i, arr) => {
       if (i % 3 === 1) out.push(<Fragment key={i}>{bit}<sup>{arr[i + 1]}</sup>{/^[A-Za-z]/.test(arr[i + 2] ?? '') ? ' ' : ''}</Fragment>)
       else if (i % 3 === 0 && bit) out.push(bit)
       return out

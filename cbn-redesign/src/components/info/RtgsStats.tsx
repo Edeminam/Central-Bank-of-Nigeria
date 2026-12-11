@@ -143,8 +143,8 @@ export default function RtgsStats() {
                     {r === last && <span className="rtgs-tag">Latest</span>}
                     {r === peak && <span className="rtgs-tag rtgs-tag--gold">Highest</span>}
                   </th>
-                  <td className="is-num">{r.volumeText}</td>
-                  <td className="is-num">{r.valueText}</td>
+                  <td className="is-num" data-label="Volume">{r.volumeText}</td>
+                  <td className="is-num" data-label="Value (₦)">{r.valueText}</td>
                   <td className="is-num rtgs-table__tn">{tn(r.value)}</td>
                 </tr>
               ))}
