@@ -118,11 +118,11 @@ export type Banknote = {
 /** Current banknotes. Images are details cropped from the CBN’s own banknote photograph. */
 export const banknotes: Banknote[] = [
   { value: '₦1,000', words: 'One Thousand Naira', portrait: 'Aliyu Mai-Bornu & Clement Isong', material: 'Paper', since: '2005', redesigned: '2022', image: '/assets/notes/n1000.jpg', focus: '35% 40%', tone: '#3d6fd1' },
-  { value: '₦500', words: 'Five Hundred Naira', portrait: 'Nnamdi Azikiwe', material: 'Paper', since: '2001', redesigned: '2022', image: '/assets/notes/n500.jpg', focus: '45% 30%', tone: '#4f9a4b' },
+  { value: '₦500', words: 'Five Hundred Naira', portrait: 'Nnamdi Azikiwe', material: 'Paper', since: '2001', redesigned: '2022', image: '/assets/notes/n500.jpg', focus: '45% 30%', tone: '#007345' },
   { value: '₦200', words: 'Two Hundred Naira', portrait: 'Ahmadu Bello', material: 'Paper', since: '2000', redesigned: '2022', image: '/assets/notes/n200.jpg', focus: '30% 35%', tone: '#d04b5b' },
   { value: '₦100', words: 'One Hundred Naira', portrait: 'Obafemi Awolowo', material: 'Paper', since: '1999', image: '/assets/notes/n100.jpg', focus: '45% 35%', tone: '#9566c4' },
   { value: '₦50', words: 'Fifty Naira', portrait: 'Four Nigerians, a symbol of national unity', material: 'Polymer', since: '1991', image: '/assets/notes/n50.jpg', focus: '30% 35%', tone: '#6f8fae' },
-  { value: '₦20', words: 'Twenty Naira', portrait: 'Murtala Mohammed', material: 'Polymer', since: '1977', image: '/assets/notes/n20.jpg', focus: '92% 55%', tone: '#4caf74' },
+  { value: '₦20', words: 'Twenty Naira', portrait: 'Murtala Mohammed', material: 'Polymer', since: '1977', image: '/assets/notes/n20.jpg', focus: '92% 55%', tone: '#005C37' },
   { value: '₦10', words: 'Ten Naira', portrait: 'Alvan Ikoku', material: 'Polymer', since: '1973', image: '/assets/notes/n10.jpg', focus: '55% 45%', tone: '#e0604f' },
   { value: '₦5', words: 'Five Naira', portrait: 'Abubakar Tafawa Balewa', material: 'Polymer', since: '1973', image: '/assets/notes/n5.jpg', focus: '55% 45%', tone: '#c99a4b' },
 ]
