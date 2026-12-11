@@ -10,13 +10,15 @@ import { Pager, SideNav } from '../components/info/SectionShell'
 import MissionValues from '../components/info/MissionValues'
 import Organogram from '../components/info/Organogram'
 import MpcCalendar from '../components/info/MpcCalendar'
+import EnairaPage from '../components/info/EnairaPage'
 
 /** Pages with a bespoke design (same words, richer layout). */
-const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram, 'calendar-of-meetings': MpcCalendar }
+const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram, 'calendar-of-meetings': MpcCalendar, enaira: EnairaPage }
 /** Bespoke pages that need the full width (section menu folds into a button). */
 const FULL = new Set(['organogram'])
 /** Page-specific intro lines where the CBN page has none. */
 const PAGE_LEAD: Record<string, string> = {
+  enaira: 'The digital form of the Naira, issued by the Central Bank of Nigeria.',
   'calendar-of-meetings': 'When the Monetary Policy Committee meets this year. Each meeting runs over two days.',
 }
 

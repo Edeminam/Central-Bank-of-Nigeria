@@ -9,7 +9,7 @@ const REVEAL_SELECTOR = [
   '.doc-list > li', '.mandate-card', '.video-grid > li', '.service-grid > li',
   '.timeline__item', '.naira-card', '.naira-gallery__head', '.feature-image', '.contact-card', '.link-columns > div',
   '.stat', '.history-list > li', '.care-list > li', '.rates-table tbody tr', '.leader',
-  '.side-card', '.about-fact', '.governor__portrait', '.governor__text', '.mvv-block', '.impact__item', '.section > .nds-container > .section__title', '.section > .nds-container > .eyebrow',
+  '.side-card', '.about-fact', '.governor__portrait', '.governor__text', '.mvv-block', '.impact__item', '.en > section', '.en-step', '.en-role', '.section > .nds-container > .section__title', '.section > .nds-container > .eyebrow',
 ].join(',')
 
 /**
