@@ -28,7 +28,6 @@ export type TopLink = { key: string; label: string; to: string }
 export type TopItem = ({ type: 'link' } & TopLink) | ({ type: 'menu' } & NavSection)
 
 export const mainNav: TopItem[] = [
-  { type: 'link', key: 'home', label: 'Home', to: '/' },
   {
     type: 'menu',
     key: 'about',

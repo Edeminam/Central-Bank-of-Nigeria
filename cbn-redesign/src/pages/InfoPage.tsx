@@ -9,11 +9,16 @@ import NotFound from './NotFound'
 import { Pager, SideNav } from '../components/info/SectionShell'
 import MissionValues from '../components/info/MissionValues'
 import Organogram from '../components/info/Organogram'
+import MpcCalendar from '../components/info/MpcCalendar'
 
 /** Pages with a bespoke design (same words, richer layout). */
-const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram }
+const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram, 'calendar-of-meetings': MpcCalendar }
 /** Bespoke pages that need the full width (section menu folds into a button). */
 const FULL = new Set(['organogram'])
+/** Page-specific intro lines where the CBN page has none. */
+const PAGE_LEAD: Record<string, string> = {
+  'calendar-of-meetings': 'When the Monetary Policy Committee meets this year. Each meeting runs over two days.',
+}
 
 const SECTION_KEY: Record<string, string> = { about: 'about', 'economic-policy': 'economic', operations: 'operations', 'financial-stability': 'stability' }
 
@@ -114,7 +119,7 @@ export default function InfoPage() {
 
   if (!entry || !ctx) return <NotFound />
   const { section, group } = ctx
-  const lead = entry.subtitle ? entry.subtitle.charAt(0).toUpperCase() + entry.subtitle.slice(1) + (/[.!?]$/.test(entry.subtitle) ? '' : '.') : (KIND_LEAD[entry.kind]?.(entry.title) ?? section.intro)
+  const lead = PAGE_LEAD[entry.id] ?? (entry.subtitle ? entry.subtitle.charAt(0).toUpperCase() + entry.subtitle.slice(1) + (/[.!?]$/.test(entry.subtitle) ? '' : '.') : (KIND_LEAD[entry.kind]?.(entry.title) ?? section.intro))
   const minutes = Math.max(1, Math.round(entry.words / 220))
   const hasToc = !!doc && doc.kind === 'article' && doc.toc.length >= 2 && !BESPOKE[entry.id]
   const wide = entry.kind !== 'article' || !!BESPOKE[entry.id]

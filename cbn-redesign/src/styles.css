@@ -1571,3 +1571,139 @@ html.is-scrolled .site-header::before, .site-header.has-mega::before { backgroun
 .shell .doc-layout__main > .about-facts { padding: 0; border: 1px solid var(--cbn-line); border-radius: 18px; background: #fff; overflow: hidden; }
 .shell .doc-layout__main > .governor { padding: clamp(1.5rem, 3vw, 2.5rem); border-radius: 22px; border: 1px solid var(--cbn-line); background: linear-gradient(180deg, #fff, #f3f6f4); }
 .shell .doc-layout__main > .naira-gallery { padding: clamp(1.5rem, 3.5vw, 2.75rem) clamp(1rem, 3vw, 2.25rem); border-radius: 24px; }
+.shell .about-fact { padding: clamp(1.1rem, 2.5vw, 1.6rem) clamp(1rem, 2.5vw, 1.5rem); }
+
+/* Monetary Policy page inside the section shell */
+.mpc-decision { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); align-items: center; padding: clamp(1.5rem, 3.5vw, 2.5rem) !important; border-radius: 22px; color: #fff; background: radial-gradient(520px 320px at 100% 0, rgb(184 145 58 / 22%), transparent 60%), linear-gradient(160deg, #00452a, #00251a) !important; box-shadow: 0 24px 48px -32px rgb(0 37 26 / 70%); }
+.mpc-decision__title { margin: 0 0 .6rem; color: #fff; font-size: clamp(1.6rem, 2.6vw, 2.1rem); font-weight: 800; letter-spacing: -.03em; }
+.mpc-decision__lead { margin: 0; color: #c9d8ce; font-size: 1rem; line-height: 1.6; }
+.mpc-decision__actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+.mpc-decision .nds-button--outline { color: #fff; border-color: rgb(255 255 255 / 35%); background: transparent; }
+.mpc-decision .nds-button--outline:hover { border-color: #e2c77f; color: #e2c77f; }
+.mpc-decision .nds-button--primary { background: #e2c77f; border-color: #e2c77f; color: #00251a; }
+.mpc-decision__stats { display: grid; gap: .75rem; margin: 0; }
+.mpc-stat { padding: 1.1rem 1.25rem; border-radius: 14px; background: rgb(255 255 255 / 7%); border: 1px solid rgb(255 255 255 / 12%); }
+.mpc-stat dt { font-size: .82rem; color: #b8cbbf; }
+.mpc-stat dd { margin: .25rem 0 0; font-size: clamp(2rem, 3.6vw, 2.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.04em; color: #e2c77f; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mpc-stat dd span { margin-left: .1em; font-size: .55em; font-weight: 700; color: #d8c48e; }
+.mpc-briefings__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: 1.5rem; }
+.mpc-briefings__head .section__title { margin: 0; }
+.shell .mpc-briefings .video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.shell .mpc-briefings .video-card__title { font-size: .95rem; line-height: 1.35; }
+@media (max-width: 1100px) { .mpc-decision { grid-template-columns: minmax(0, 1fr); } .mpc-decision__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .shell .mpc-briefings .video-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .mpc-decision__stats { grid-template-columns: minmax(0, 1fr); } }
+
+/* =====================================================================
+   MPC CALENDAR OF MEETINGS
+   ===================================================================== */
+.mpc-cal { --held: #007345; --up: #b8913a; display: grid; gap: 1.5rem; }
+.mpc-cal.is-loading { min-height: 60vh; border-radius: 22px; background: var(--cbn-tint); }
+.mpc-cal__hero { position: relative; overflow: hidden; padding: clamp(1.5rem, 3.5vw, 2.5rem); border-radius: 22px; color: #fff; background: radial-gradient(520px 300px at 100% 0, rgb(184 145 58 / 24%), transparent 60%), linear-gradient(160deg, #00452a, #00251a); box-shadow: 0 24px 48px -32px rgb(0 37 26 / 70%); }
+.mpc-cal__hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 2rem; }
+.mpc-cal__title { margin: 0; color: #fff; font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; letter-spacing: -.03em; }
+.mpc-cal__sub { margin: .5rem 0 0; color: #b8cbbf; font-size: .95rem; }
+.mpc-cal__status { display: grid; gap: .1rem; min-width: 220px; padding: 1rem 1.25rem; border-radius: 14px; background: rgb(255 255 255 / 7%); border: 1px solid rgb(255 255 255 / 14%); }
+.mpc-cal__status-label { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #e2c77f; }
+.mpc-cal__status-main { font-size: 1.5rem; font-weight: 800; letter-spacing: -.03em; }
+.mpc-cal__status-date { font-size: .9rem; color: #c9d8ce; }
+.mpc-cal__count { margin-top: .4rem; font-size: .85rem; color: #c9d8ce; }
+.mpc-cal__count b { color: #e2c77f; font-size: 1.1rem; }
+
+.mpc-rail { margin-top: 2rem; }
+.mpc-rail__track { position: relative; height: 6px; border-radius: 6px; background: rgb(255 255 255 / 14%); margin: 2.2rem .5rem 0; }
+.mpc-rail__done { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, rgb(226 199 127 / 35%), #e2c77f); }
+.mpc-rail__pin { position: absolute; top: 50%; width: 16px; height: 16px; padding: 0; border-radius: 50%; border: 3px solid #00341f; transform: translate(-50%, -50%); cursor: pointer; background: #e2c77f; transition: transform .25s var(--ease-out); }
+.mpc-rail__pin.is-held { background: #fff; }
+.mpc-rail__pin:hover { transform: translate(-50%, -50%) scale(1.25); }
+.mpc-rail__pin span { position: absolute; bottom: 150%; left: 50%; transform: translateX(-50%); font-size: .72rem; font-weight: 700; color: #fff; white-space: nowrap; }
+.mpc-rail__today { position: absolute; top: -10px; bottom: -10px; width: 2px; background: #fff; border-radius: 2px; }
+.mpc-rail__today span { position: absolute; top: 135%; left: 50%; transform: translateX(-50%); padding: .1rem .4rem; border-radius: 4px; background: #fff; color: #00341f; font-size: .65rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.mpc-rail__months { display: grid; grid-template-columns: repeat(12, 1fr); margin: 2.1rem .5rem 0; font-size: .7rem; color: #8fa99a; letter-spacing: .04em; }
+
+.mpc-cal__bar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.mpc-seg { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--cbn-tint); border: 1px solid var(--cbn-line); }
+.mpc-seg button { min-height: 36px; padding: 0 1rem; border: 0; border-radius: 999px; background: none; font: inherit; font-size: .88rem; font-weight: 600; color: var(--cbn-muted); cursor: pointer; transition: background-color .2s, color .2s; }
+.mpc-seg button.is-on { background: var(--cbn-green-900); color: #fff; }
+.mpc-legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; list-style: none; margin: 0; padding: 0; font-size: .82rem; color: var(--cbn-muted); }
+.mpc-legend li { display: inline-flex; align-items: center; gap: .4rem; }
+.mpc-legend i { width: 14px; height: 14px; border-radius: 4px; }
+.mpc-legend i.is-held { background: var(--held); }
+.mpc-legend i.is-upcoming { background: var(--up); }
+.mpc-legend i.is-today { border: 2px solid var(--cbn-ink); }
+.mpc-cal__ics { margin-left: auto; }
+
+.cal-year { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+.cal-month { padding: .9rem .8rem .8rem; border-radius: 14px; background: #fff; border: 1px solid var(--cbn-line); transition: border-color .25s, box-shadow .25s; }
+.cal-month.has-meeting { border-color: #cfe0d5; box-shadow: 0 10px 24px -20px rgb(0 52 31 / 45%); }
+.cal-month.is-now { outline: 2px solid var(--cbn-gold); outline-offset: -1px; }
+.cal-month__head { display: flex; align-items: center; gap: .4rem; margin-bottom: .55rem; min-height: 22px; }
+.cal-month__name { flex: 1; font-size: .88rem; font-weight: 700; color: var(--cbn-ink); }
+.cal-month__tag { padding: .1rem .45rem; border-radius: 999px; font-size: .66rem; font-weight: 700; color: #fff; background: var(--held); }
+.cal-month__tag.is-upcoming, .cal-month__tag.is-live { background: var(--up); }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 2px; text-align: center; }
+.cal-grid__dow { font-size: .62rem; font-weight: 700; color: #9aa79f; padding-bottom: .2rem; }
+.cal-day { display: grid; place-items: center; aspect-ratio: 1; min-width: 0; font-size: .72rem; font-variant-numeric: tabular-nums; color: var(--cbn-ink); border-radius: 6px; }
+.cal-day.is-weekend { color: #a3aea7; }
+.cal-day.is-today { box-shadow: inset 0 0 0 2px var(--cbn-ink); font-weight: 800; }
+button.cal-day { padding: 0; border: 0; font: inherit; font-size: .72rem; font-weight: 700; color: #fff; cursor: pointer; transition: transform .2s var(--ease-out), filter .2s; }
+.cal-day.is-meeting.is-held { background: var(--held); }
+.cal-day.is-meeting.is-upcoming, .cal-day.is-meeting.is-live { background: var(--up); color: #1f1606; }
+.cal-day.is-d1 { border-radius: 6px 0 0 6px; }
+.cal-day.is-d2 { border-radius: 0 6px 6px 0; }
+.cal-day.is-d1:nth-child(7n) { border-radius: 6px; } /* Sunday wraps */
+button.cal-day:hover, .cal-day.is-focus { filter: brightness(1.12); transform: scale(1.12); position: relative; z-index: 1; box-shadow: 0 6px 14px -6px rgb(0 52 31 / 60%); }
+
+.mpc-table caption { caption-side: top; text-align: left; padding: .9rem 1rem; font-weight: 700; }
+.mpc-table th[scope=row] { font-weight: 600; }
+
+.mpc-sched__title { margin: .5rem 0 1rem; font-size: 1.25rem; font-weight: 800; letter-spacing: -.02em; }
+.mpc-sched__list { display: grid; gap: .75rem; list-style: none; margin: 0; padding: 0; }
+.mpc-meet { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem; align-items: start; padding: 1.1rem 1.25rem; border-radius: 16px; background: #fff; border: 1px solid var(--cbn-line); transition: border-color .25s, box-shadow .25s, transform .25s var(--ease-out); scroll-margin-top: 140px; }
+.mpc-meet:hover, .mpc-meet.is-focus { border-color: #b9d2c2; box-shadow: 0 16px 32px -24px rgb(0 52 31 / 55%); transform: translateY(-2px); }
+.mpc-meet.is-next { border-color: var(--up); box-shadow: 0 0 0 3px rgb(184 145 58 / 18%); }
+.mpc-meet__date { display: grid; width: 74px; overflow: hidden; border-radius: 12px; text-align: center; border: 1px solid var(--cbn-line); background: #fff; }
+.mpc-meet__mon { padding: .25rem 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: var(--held); }
+.mpc-meet.is-upcoming .mpc-meet__mon, .mpc-meet.is-live .mpc-meet__mon { background: var(--up); color: #1f1606; }
+.mpc-meet__days { padding: .45rem 0 .5rem; font-size: 1.35rem; font-weight: 800; letter-spacing: -.04em; color: var(--cbn-ink); font-variant-numeric: tabular-nums; }
+.mpc-meet__days small { margin: 0 .05em; font-size: .7em; color: var(--cbn-muted); }
+.mpc-meet__top { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.mpc-meet__name { margin: 0; font-size: 1.08rem; font-weight: 750; letter-spacing: -.015em; }
+.mpc-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .15rem .55rem; border-radius: 999px; font-size: .72rem; font-weight: 700; }
+.mpc-chip::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.mpc-chip.is-held { color: #00573a; background: #e3f1e8; }
+.mpc-chip.is-upcoming, .mpc-chip.is-live { color: #7a5a14; background: #f8eed3; }
+.mpc-meet__days-list { display: flex; flex-wrap: wrap; gap: .3rem 1.75rem; margin: .5rem 0 0; font-size: .9rem; }
+.mpc-meet__days-list div { display: flex; gap: .45rem; }
+.mpc-meet__days-list dt { font-weight: 700; color: var(--cbn-gold); }
+.mpc-meet__days-list dd { margin: 0; color: var(--cbn-muted); }
+.mpc-meet__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+.mpc-meet__actions:empty { display: none; }
+.mpc-act { display: inline-flex; align-items: center; gap: .4rem; min-height: 34px; padding: 0 .8rem; border-radius: 999px; border: 1px solid var(--cbn-line); background: var(--cbn-tint); font: inherit; font-size: .82rem; font-weight: 600; color: var(--cbn-green-800); text-decoration: none; cursor: pointer; transition: border-color .2s, background-color .2s; }
+.mpc-act:hover { border-color: var(--cbn-green); background: #fff; }
+.mpc-act svg { width: 15px; height: 15px; }
+.mpc-act .mpc-act__ext { width: 12px; height: 12px; opacity: .6; }
+.mpc-cal__note { margin: 1.25rem 0 0; font-size: .85rem; color: var(--cbn-muted); }
+
+@media (max-width: 1100px) { .cal-year { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .cal-year { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mpc-cal__ics { margin-left: 0; }
+  .mpc-rail__months span:nth-child(even) { visibility: hidden; }
+}
+@media (max-width: 480px) {
+  .cal-year { grid-template-columns: minmax(0, 1fr); }
+  .cal-month:not(.has-meeting) { display: none; }
+  .mpc-meet { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .mpc-meet__date { display: flex; width: auto; align-items: stretch; }
+  .mpc-meet__mon { display: grid; place-items: center; padding: 0 .7rem; }
+  .mpc-meet__days { padding: .3rem .8rem; font-size: 1.1rem; }
+  .mpc-cal__status { min-width: 0; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .mpc-meet, button.cal-day { transition: none; } .mpc-meet:hover { transform: none; } }
+.mpc-rail__months { margin-top: 3rem; }
+@media (max-width: 480px) {
+  .mpc-rail__pin span { display: none; }
+  .mpc-meet__date { width: fit-content; }
+  .cal-day { aspect-ratio: auto; height: 34px; font-size: .8rem; }
+}
