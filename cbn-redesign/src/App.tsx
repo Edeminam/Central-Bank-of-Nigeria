@@ -11,6 +11,7 @@ import News from './pages/News'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
 import BackToTop from './components/BackToTop'
+import Assistant from './components/assistant/Assistant'
 import { useSiteMotion } from './motion'
 import InfoPage from './pages/InfoPage'
 import { byRoute } from './content'
@@ -54,6 +55,7 @@ export default function App() {
       </main>
       <Footer />
       <BackToTop />
+      <Assistant />
     </>
   )
 }

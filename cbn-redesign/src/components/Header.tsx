@@ -117,6 +117,7 @@ export default function Header() {
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''
+    document.documentElement.classList.toggle('nav-open', mobileOpen)
   }, [mobileOpen])
 
   // Escape closes; clicking outside closes

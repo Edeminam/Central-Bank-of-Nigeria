@@ -32,6 +32,18 @@ export const byCbnPath = new Map(registry.map((r) => [r.cbn, r]))
 const pageModules = import.meta.glob<PageDoc>('./pages/*.json', { import: 'default' })
 const dataModules = import.meta.glob<unknown[]>('./data/*.json', { import: 'default' })
 
+/** Load one imported page outside React (used by the site assistant). */
+export function loadPageDoc(id: string): Promise<PageDoc | null> {
+  const load = pageModules[`./pages/${id}.json`]
+  return load ? load() : Promise.resolve(null)
+}
+
+/** Load a bundled data snapshot outside React. */
+export function loadSnapshot<T>(name: string): Promise<T[] | null> {
+  const load = dataModules[`./data/${name}.json`]
+  return load ? (load() as Promise<T[]>) : Promise.resolve(null)
+}
+
 export function usePageDoc(id: string | undefined) {
   const [doc, setDoc] = useState<PageDoc | null>(null)
   useEffect(() => {
