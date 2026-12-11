@@ -1,0 +1,12 @@
+{
+"id": "movement-in-reserves",
+"title": "Movement in Foreign Reserves",
+"subtitle": "",
+"cbn": "/intops/reserve.html",
+"kind": "series",
+"html": "",
+"toc": [],
+"api": "GetAllReserves",
+"series": "reserves",
+"snapshot": "api-getallreserves"
+}

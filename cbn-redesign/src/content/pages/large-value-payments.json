@@ -1,0 +1,20 @@
+{
+"id": "large-value-payments",
+"title": "Large Value Payments",
+"subtitle": "",
+"cbn": "/PaymentsSystem/LargeValuePayments.html",
+"kind": "article",
+"html": "<p><strong>Real-Time Gross Settlement (RTGS) and Scripless Securities Settlement System (S4)</strong>\n\t<br>\n\tIn line with global trends in managing inherent payment and settlement\n\trisks in large value payments, the CBN commenced the operations of the Real Time Gross Settlement System in December 2006. \n\t</p>\n\t<p>\n\tThe Real Time Gross Settlement System was deployed on December 18, 2013, along with the Central Securities Depository (CSD). The purpose of the replacement of the old RTGS System was to have a robust system that would meet all the users&#x27; requirements and address all the challenges with the old system.\n\t</p>\n\t<p>\n\t\tThe upgrade to the RTGS and S4 was released on April 11, 2023, to accommodate some developments in the banking system. The new system was deployed with the following upgrades to both technical and business features:\n\t</p>\n\t<h2 id=\"technical-upgrade\">Technical Upgrade</h2>\n\t<ol>\n\t\t<li>ISO 20022 Support</li>\n        <li>Migration from SWIFT to private networl</li>\n        <li>New Graphical User Interface (GUI) using modern architecture</li>\n        <li>24/7 support</li>\n\t\t<li>Robust Application Interface (API) for seamless integration with other financial market infrastructures\n\t\t\te.g. Financial Market Dealers Quotation (FMDQ), Central Securities Cleaning System (CSCS)\n\t\t</li>\n\t</ol>\n\t<h2 id=\"new-features-based-on-business-requirements\">New features based on business requirements:</h2>\n\t<ol>\n\t\t<li>Support for Non-interest financial instruments (Sukuk, Central Bank Non-Interest Notes (CNIN) and operations (CBN Asset-backed Securities)</li>\n        <li>Security lending and borrowing (FFLF and IDF)</li>\n        <li>Robust collateral management</li>\n        <li>Interbank placement support</li>\n\t\t<li>Support for Redemption of instruments using Call/Put options</li>\n\t\t<li>Redemption of instruments with amortization principles</li>\n\t\t<li>Automated offsetting of payments</li>\n\t\t<li>Provision of support for underwriting auction</li>\n\t\t<li>The spacing of the (4) settlement session with the cut-off time for sessions 0,1,2 &amp; 3 amended to 9 am,12 noon, 3 pm and 6 pm respectively and the extension of external users on RTGS and S4 from 4:30 pm to 6:30 pm.</li>\n\t\t<li>Change of RTGS system configuration to accommodate all schemes and instruments in each of the (4) four settlement sessions.</li>\n\t</ol>",
+"toc": [
+{
+"level": 2,
+"id": "technical-upgrade",
+"text": "Technical Upgrade"
+},
+{
+"level": 2,
+"id": "new-features-based-on-business-requirements",
+"text": "New features based on business requirements:"
+}
+]
+}

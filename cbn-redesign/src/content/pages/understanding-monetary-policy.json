@@ -1,0 +1,12 @@
+{
+"id": "understanding-monetary-policy",
+"title": "Understanding Monetary Policy Series",
+"subtitle": "",
+"cbn": "/Documents/UMPseries.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetUnderstdgMonPolicySeries",
+"series": null,
+"snapshot": "api-getunderstdgmonpolicyseries"
+}

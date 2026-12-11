@@ -1,0 +1,12 @@
+{
+"id": "supervision-publications",
+"title": "Supervision Publications",
+"subtitle": "",
+"cbn": "/Documents/bsdpublications.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetSupervisionPublications",
+"series": null,
+"snapshot": "api-getsupervisionpublications"
+}

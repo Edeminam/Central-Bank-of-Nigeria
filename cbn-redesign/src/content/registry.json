@@ -1,0 +1,702 @@
+[
+ {
+  "id": "reforms-initiatives",
+  "route": "/about/reforms-initiatives",
+  "cbn": "/AboutCBN/Reforms.html",
+  "title": "Reforms & Initiatives",
+  "subtitle": "",
+  "section": "about",
+  "kind": "article",
+  "words": 9658
+ },
+ {
+  "id": "history",
+  "route": "/about/history",
+  "cbn": "/AboutCBN/History.html",
+  "title": "History of the CBN",
+  "subtitle": "going down memory lane",
+  "section": "about",
+  "kind": "article",
+  "words": 719
+ },
+ {
+  "id": "mission-vision-values",
+  "route": "/about/mission-vision-values",
+  "cbn": "/AboutCBN/Mission.html",
+  "title": "Mission, Vision & Core Values",
+  "subtitle": "to be a trusted and respected Central Bank promoting confidence in the economy",
+  "section": "about",
+  "kind": "article",
+  "words": 111
+ },
+ {
+  "id": "organogram",
+  "route": "/about/organogram",
+  "cbn": "/AboutCBN/Organogram.html",
+  "title": "Organogram",
+  "subtitle": "the organizational structure of the CBN",
+  "section": "about",
+  "kind": "article",
+  "words": 0
+ },
+ {
+  "id": "the-board",
+  "route": "/about/the-board",
+  "cbn": "/AboutCBN/TheList.html",
+  "title": "The Board",
+  "subtitle": "a trusted and respected Central Bank promoting confidence in the economy",
+  "section": "about",
+  "kind": "people",
+  "words": 0
+ },
+ {
+  "id": "directorates-departments",
+  "route": "/about/directorates-departments",
+  "cbn": "/AboutCBN/Departments.html",
+  "title": "Directorates & Departments",
+  "subtitle": "",
+  "section": "about",
+  "kind": "article",
+  "words": 194
+ },
+ {
+  "id": "departmental-directors",
+  "route": "/about/departmental-directors",
+  "cbn": "/AboutCBN/TheListDirectors.html",
+  "title": "Departmental Directors",
+  "subtitle": "a trusted and respected Central Bank promoting confidence in the economy",
+  "section": "about",
+  "kind": "people",
+  "words": 0
+ },
+ {
+  "id": "branches",
+  "route": "/about/branches",
+  "cbn": "/AboutCBN/Branches.html",
+  "title": "Branches",
+  "subtitle": "all across the country",
+  "section": "about",
+  "kind": "branches",
+  "words": 0
+ },
+ {
+  "id": "international-training-institute",
+  "route": "/about/international-training-institute",
+  "cbn": "/AboutCBN/ITI.html",
+  "title": "International Training Institute (ITI)",
+  "subtitle": "",
+  "section": "about",
+  "kind": "article",
+  "words": 190
+ },
+ {
+  "id": "past-governors",
+  "route": "/about/past-governors",
+  "cbn": "/AboutCBN/AllGovernors.html",
+  "title": "Past Governors",
+  "subtitle": "",
+  "section": "about",
+  "kind": "people",
+  "words": 0
+ },
+ {
+  "id": "freedom-of-information",
+  "route": "/about/freedom-of-information",
+  "cbn": "/FOI/",
+  "title": "Freedom of Information (FOI) Office",
+  "subtitle": "adhering to the tenets of the FOI Act in the CBN",
+  "section": "about",
+  "kind": "article",
+  "words": 389
+ },
+ {
+  "id": "service-charter",
+  "route": "/about/service-charter",
+  "cbn": "/AboutCBN/Charter.html",
+  "title": "The CBN Service Charter",
+  "subtitle": "",
+  "section": "about",
+  "kind": "article",
+  "words": 149
+ },
+ {
+  "id": "cbn-act-audio",
+  "route": "/about/cbn-act-audio",
+  "cbn": "/Audios/cbnact/playcbnact.html",
+  "title": "CBN Act 2007 (Audio Version)",
+  "subtitle": "the legal framework guiding the Bank's operations",
+  "section": "about",
+  "kind": "audio",
+  "words": 0
+ },
+ {
+  "id": "foi-faq",
+  "route": "/about/foi-faq",
+  "cbn": "/FOI/FAQonFOIOffice.html",
+  "title": "Frequently Asked Questions on FOI Office",
+  "subtitle": "adhering to the tenets of the FOI Act in the CBN",
+  "section": "about",
+  "kind": "article",
+  "words": 769
+ },
+ {
+  "id": "educational-resources",
+  "route": "/about/educational-resources",
+  "cbn": "/educational.html",
+  "title": "Educational Resources",
+  "subtitle": "learn what we do",
+  "section": "about",
+  "kind": "article",
+  "words": 318
+ },
+ {
+  "id": "faqs",
+  "route": "/about/faqs",
+  "cbn": "/FAQS/",
+  "title": "Frequently Asked Questions",
+  "subtitle": "",
+  "section": "about",
+  "kind": "faqs",
+  "words": 0
+ },
+ {
+  "id": "site-map",
+  "route": "/about/site-map",
+  "cbn": "/SiteMap.html",
+  "title": "Site Map",
+  "subtitle": "",
+  "section": "about",
+  "kind": "sitemap",
+  "words": 0
+ },
+ {
+  "id": "activities-of-the-mpc",
+  "route": "/economic-policy/activities-of-the-mpc",
+  "cbn": "/MonetaryPolicy/Activities.html",
+  "title": "Activities of the Monetary Policy Committee",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 2706
+ },
+ {
+  "id": "monetary-policy-reforms",
+  "route": "/economic-policy/monetary-policy-reforms",
+  "cbn": "/MonetaryPolicy/MP_Reforms.html",
+  "title": "Monetary Policy Reforms",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1320
+ },
+ {
+  "id": "committees",
+  "route": "/economic-policy/committees",
+  "cbn": "/MonetaryPolicy/Committees.html",
+  "title": "Monetary Policy Committees",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1090
+ },
+ {
+  "id": "calendar-of-meetings",
+  "route": "/economic-policy/calendar-of-meetings",
+  "cbn": "/MonetaryPolicy/calendar.html",
+  "title": "Calendar of Meetings",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 51
+ },
+ {
+  "id": "policy-decisions",
+  "route": "/economic-policy/policy-decisions",
+  "cbn": "/MonetaryPolicy/decisions.html",
+  "title": "Monetary Policy Decisions",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 7059
+ },
+ {
+  "id": "policy-communiques",
+  "route": "/economic-policy/policy-communiques",
+  "cbn": "/Documents/mpc.html",
+  "title": "Monetary Policy Communiques",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "monetary-policy-faqs",
+  "route": "/economic-policy/monetary-policy-faqs",
+  "cbn": "/FAQS/FAQS.html?Category=MonetaryPolicy",
+  "title": "Monetary Policy FAQs",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "faqs",
+  "words": 0
+ },
+ {
+  "id": "international-economic-cooperation",
+  "route": "/economic-policy/international-economic-cooperation",
+  "cbn": "/MonetaryPolicy/IntOps.html",
+  "title": "International Economic Cooperation",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1116
+ },
+ {
+  "id": "monetary-policy-review",
+  "route": "/economic-policy/monetary-policy-review",
+  "cbn": "/Documents/policyreview.html",
+  "title": "Monetary Policy Review",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "policy-guidelines",
+  "route": "/economic-policy/policy-guidelines",
+  "cbn": "/Documents/Monetarycreditguide.html",
+  "title": "Monetary, Credit, Foreign Trade & Exchange Policy Guidelines",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "afcfta",
+  "route": "/economic-policy/afcfta",
+  "cbn": "/MonetaryPolicy/AfCFTA.html",
+  "title": "African Continental Free Trade Area (AfCFTA)",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1760
+ },
+ {
+  "id": "understanding-monetary-policy",
+  "route": "/economic-policy/understanding-monetary-policy",
+  "cbn": "/Documents/UMPseries.html",
+  "title": "Understanding Monetary Policy Series",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "fx-market",
+  "route": "/economic-policy/fx-market",
+  "cbn": "/intops/FXMarket.html",
+  "title": "Foreign Exchange Market in Nigeria",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 825
+ },
+ {
+  "id": "fx-structure-management",
+  "route": "/economic-policy/fx-structure-management",
+  "cbn": "/intops/FXStructureAndManagement.html",
+  "title": "FX Structure and Management",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 808
+ },
+ {
+  "id": "reserves",
+  "route": "/economic-policy/reserves",
+  "cbn": "/intops/",
+  "title": "Reserve Management",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1747
+ },
+ {
+  "id": "movement-in-reserves",
+  "route": "/economic-policy/movement-in-reserves",
+  "cbn": "/intops/reserve.html",
+  "title": "Movement in Foreign Reserves",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "series",
+  "words": 0
+ },
+ {
+  "id": "external-reserves-faqs",
+  "route": "/economic-policy/external-reserves-faqs",
+  "cbn": "/intops/ExtReservesFAQs.html",
+  "title": "External Reserves Management FAQs",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "faqs",
+  "words": 84
+ },
+ {
+  "id": "psv2020",
+  "route": "/economic-policy/psv2020",
+  "cbn": "/PaymentsSystem/PSV2020.html",
+  "title": "Payments System Vision 2020",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 803
+ },
+ {
+  "id": "psv2025",
+  "route": "/economic-policy/psv2025",
+  "cbn": "/PaymentsSystem/PSV2025.html",
+  "title": "Payments System Vision 2025",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 613
+ },
+ {
+  "id": "psv2028",
+  "route": "/economic-policy/psv2028",
+  "cbn": "/PaymentsSystem/PSV2028.html",
+  "title": "Payments System Vision 2028",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 286
+ },
+ {
+  "id": "payments-guidelines",
+  "route": "/economic-policy/payments-guidelines",
+  "cbn": "/Documents/PaymentsSystemGuidelines.html",
+  "title": "Payments System Guidelines",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "money-transfer-operators",
+  "route": "/economic-policy/money-transfer-operators",
+  "cbn": "/PaymentsSystem/InternationalMoneyTransferOperators.html",
+  "title": "International Money Transfer Operators",
+  "subtitle": "",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 1612
+ },
+ {
+  "id": "research",
+  "route": "/economic-policy/research",
+  "cbn": "/Research/",
+  "title": "Research",
+  "subtitle": "providing a strong conceptual and empirical basis for policy-making",
+  "section": "economic-policy",
+  "kind": "article",
+  "words": 3
+ },
+ {
+  "id": "currency-operations",
+  "route": "/operations/currency-operations",
+  "cbn": "/currency/",
+  "title": "Currency Operations",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 126
+ },
+ {
+  "id": "legal-tender",
+  "route": "/operations/legal-tender",
+  "cbn": "/currency/legaltender.html",
+  "title": "Legal Tender",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 131
+ },
+ {
+  "id": "currency-gallery",
+  "route": "/operations/currency-gallery",
+  "cbn": "/currency/gallery.html",
+  "title": "Currency Gallery",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 283
+ },
+ {
+  "id": "security-features",
+  "route": "/operations/security-features",
+  "cbn": "/currency/SecurityFeatures.html",
+  "title": "Security Features",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 658
+ },
+ {
+  "id": "features-of-nigerian-currency",
+  "route": "/operations/features-of-nigerian-currency",
+  "cbn": "/currency/FeaturesCoins.html",
+  "title": "Features of Nigerian Currency",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 1021
+ },
+ {
+  "id": "clean-notes-policy",
+  "route": "/operations/clean-notes-policy",
+  "cbn": "/currency/cleanpolicy.html",
+  "title": "Clean Notes Policy",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 1110
+ },
+ {
+  "id": "enaira",
+  "route": "/operations/enaira",
+  "cbn": "/currency/eNaira.html",
+  "title": "eNaira",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 84
+ },
+ {
+  "id": "banknote-handling",
+  "route": "/operations/banknote-handling",
+  "cbn": "/currency/banknoteHandling.html",
+  "title": "Banknote Handling Practices",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 255
+ },
+ {
+  "id": "international-payments",
+  "route": "/operations/international-payments",
+  "cbn": "/intops/payments.html",
+  "title": "International Payments",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "series",
+  "words": 0
+ },
+ {
+  "id": "rtgs-statistics",
+  "route": "/operations/rtgs-statistics",
+  "cbn": "/intops/MonthlyRTGSstats.html",
+  "title": "Monthly Statistics on Wholesale RTGS Transactions",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 128
+ },
+ {
+  "id": "accredited-cheque-printers",
+  "route": "/operations/accredited-cheque-printers",
+  "cbn": "/intops/AccredCheqPrinters.html",
+  "title": "Accredited Cheque Printers & Personalizers",
+  "subtitle": "",
+  "section": "operations",
+  "kind": "article",
+  "words": 282
+ },
+ {
+  "id": "supervision",
+  "route": "/financial-stability/supervision",
+  "cbn": "/supervision/",
+  "title": "Supervision",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 234
+ },
+ {
+  "id": "supervision-framework",
+  "route": "/financial-stability/supervision-framework",
+  "cbn": "/supervision/framework2.html",
+  "title": "Supervision Framework",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 107
+ },
+ {
+  "id": "consumer-protection",
+  "route": "/financial-stability/consumer-protection",
+  "cbn": "/supervision/cpd.html",
+  "title": "Consumer Protection",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 193
+ },
+ {
+  "id": "aml-cft",
+  "route": "/financial-stability/aml-cft",
+  "cbn": "/supervision/AML-CFT/",
+  "title": "Anti-Money Laundering and Counter Financing Terrorism",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 233
+ },
+ {
+  "id": "credit-risk-management",
+  "route": "/financial-stability/credit-risk-management",
+  "cbn": "/supervision/crms.html",
+  "title": "Credit Risk Management",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 810
+ },
+ {
+  "id": "financial-institutions",
+  "route": "/financial-stability/financial-institutions",
+  "cbn": "/supervision/finstitutions.html",
+  "title": "Financial Institutions",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 64
+ },
+ {
+  "id": "fsrcc",
+  "route": "/financial-stability/fsrcc",
+  "cbn": "/supervision/fsrcc.html",
+  "title": "Financial Services Regulation Coordinating Committee",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 127
+ },
+ {
+  "id": "microfinance-returns",
+  "route": "/financial-stability/microfinance-returns",
+  "cbn": "/supervision/mfbreturns.html",
+  "title": "Microfinance Monthly Returns Guide",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 75
+ },
+ {
+  "id": "circulars-guidelines",
+  "route": "/financial-stability/circulars-guidelines",
+  "cbn": "/Documents/bsdcirculars.html",
+  "title": "Supervision Circulars & Guidelines",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "supervision-publications",
+  "route": "/financial-stability/supervision-publications",
+  "cbn": "/Documents/bsdpublications.html",
+  "title": "Supervision Publications",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "payments-system",
+  "route": "/financial-stability/payments-system",
+  "cbn": "/PaymentsSystem/",
+  "title": "Payments System Supervision",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 2144
+ },
+ {
+  "id": "retail-payments",
+  "route": "/financial-stability/retail-payments",
+  "cbn": "/PaymentsSystem/RetailPayments.html",
+  "title": "Retail Payments",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 1715
+ },
+ {
+  "id": "payment-modes",
+  "route": "/financial-stability/payment-modes",
+  "cbn": "/PaymentsSystem/modes.html",
+  "title": "Payment Modes in Nigeria",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 1773
+ },
+ {
+  "id": "large-value-payments",
+  "route": "/financial-stability/large-value-payments",
+  "cbn": "/PaymentsSystem/LargeValuePayments.html",
+  "title": "Large Value Payments",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 326
+ },
+ {
+  "id": "oversight",
+  "route": "/financial-stability/oversight",
+  "cbn": "/PaymentsSystem/Oversight.html",
+  "title": "Oversight",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 121
+ },
+ {
+  "id": "payment-service-providers",
+  "route": "/financial-stability/payment-service-providers",
+  "cbn": "/PaymentsSystem/PSPs.html",
+  "title": "Payment Service Providers",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 2225
+ },
+ {
+  "id": "bvn",
+  "route": "/financial-stability/bvn",
+  "cbn": "/PaymentsSystem/BVN.html",
+  "title": "Bank Verification Number",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 2802
+ },
+ {
+  "id": "payments-circulars",
+  "route": "/financial-stability/payments-circulars",
+  "cbn": "/Documents/BODcirculars.html",
+  "title": "Payments System Circulars",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "library",
+  "words": 0
+ },
+ {
+  "id": "e-payments-statistics",
+  "route": "/financial-stability/e-payments-statistics",
+  "cbn": "/PaymentsSystem/ePaymentStatistics.html",
+  "title": "e-Payment Statistics",
+  "subtitle": "",
+  "section": "financial-stability",
+  "kind": "article",
+  "words": 764
+ }
+]

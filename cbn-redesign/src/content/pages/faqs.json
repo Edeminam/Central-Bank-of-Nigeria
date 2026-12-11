@@ -1,0 +1,12 @@
+{
+"id": "faqs",
+"title": "Frequently Asked Questions",
+"subtitle": "",
+"cbn": "/FAQS/",
+"kind": "faqs",
+"html": "",
+"toc": [],
+"api": "GetFAQs",
+"series": null,
+"snapshot": "api-getfaqs"
+}

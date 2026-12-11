@@ -1,0 +1,12 @@
+{
+"id": "international-payments",
+"title": "International Payments",
+"subtitle": "",
+"cbn": "/intops/payments.html",
+"kind": "series",
+"html": "",
+"toc": [],
+"api": "GetAllIntPayments",
+"series": "payments",
+"snapshot": "api-getallintpayments"
+}

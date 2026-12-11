@@ -1,0 +1,12 @@
+{
+"id": "payments-circulars",
+"title": "Payments System Circulars",
+"subtitle": "",
+"cbn": "/Documents/BODcirculars.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetPSMDCirculars",
+"series": null,
+"snapshot": "api-getpsmdcirculars"
+}

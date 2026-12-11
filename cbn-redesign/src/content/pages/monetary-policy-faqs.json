@@ -1,0 +1,12 @@
+{
+"id": "monetary-policy-faqs",
+"title": "Monetary Policy FAQs",
+"subtitle": "",
+"cbn": "/FAQS/FAQS.html?Category=MonetaryPolicy",
+"kind": "faqs",
+"html": "",
+"toc": [],
+"api": "GetFAQsByCategory/Monetary%20Policy",
+"series": null,
+"snapshot": "api-getfaqsbycategory-monetary-20policy"
+}

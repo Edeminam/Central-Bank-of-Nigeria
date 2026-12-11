@@ -1,0 +1,12 @@
+{
+"id": "branches",
+"title": "Branches",
+"subtitle": "all across the country",
+"cbn": "/AboutCBN/Branches.html",
+"kind": "branches",
+"html": "",
+"toc": [],
+"api": "GetBranches",
+"series": null,
+"snapshot": "api-getbranches"
+}

@@ -1,0 +1,12 @@
+{
+"id": "payments-guidelines",
+"title": "Payments System Guidelines",
+"subtitle": "",
+"cbn": "/Documents/PaymentsSystemGuidelines.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetPSMDGuidelines",
+"series": null,
+"snapshot": "api-getpsmdguidelines"
+}

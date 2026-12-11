@@ -1,0 +1,12 @@
+{
+"id": "circulars-guidelines",
+"title": "Supervision Circulars & Guidelines",
+"subtitle": "",
+"cbn": "/Documents/bsdcirculars.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetSupervisionCirculars",
+"series": null,
+"snapshot": "api-getsupervisioncirculars"
+}

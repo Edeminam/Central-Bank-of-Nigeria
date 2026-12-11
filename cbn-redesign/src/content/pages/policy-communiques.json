@@ -1,0 +1,12 @@
+{
+"id": "policy-communiques",
+"title": "Monetary Policy Communiques",
+"subtitle": "",
+"cbn": "/Documents/mpc.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetAllMpc",
+"series": null,
+"snapshot": "api-getallmpc"
+}

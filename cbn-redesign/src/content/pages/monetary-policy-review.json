@@ -1,0 +1,12 @@
+{
+"id": "monetary-policy-review",
+"title": "Monetary Policy Review",
+"subtitle": "",
+"cbn": "/Documents/policyreview.html",
+"kind": "library",
+"html": "",
+"toc": [],
+"api": "GetMonPolRevw",
+"series": null,
+"snapshot": "api-getmonpolrevw"
+}

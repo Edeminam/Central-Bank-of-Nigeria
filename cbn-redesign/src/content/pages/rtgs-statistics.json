@@ -1,0 +1,15 @@
+{
+"id": "rtgs-statistics",
+"title": "Monthly Statistics on Wholesale RTGS Transactions",
+"subtitle": "",
+"cbn": "/intops/MonthlyRTGSstats.html",
+"kind": "article",
+"html": "<h3 id=\"volume-value\">(Volume &amp; Value)</h3>\n<div class=\"table-scroll\" tabindex=\"0\"><table>\n<tr><th>Month</th><th>Volume</th><th>Value (=N=)</th></tr>\n<tr><td>01/08/2024</td><td>30,181</td><td>15,729,611,073,150.20</td></tr>\n<tr><td>01/09/2024</td><td>33,615</td><td>15,788,439,452,231.90</td></tr>\n<tr><td>01/10/2024</td><td>36,881</td><td>19,044,703,847,810.50</td></tr>\n<tr><td>01/11/2024</td><td>33,691</td><td>19,734,136,592,920.60</td></tr>\n<tr><td>01/12/2024</td><td>37,866</td><td>36,442,584,924,159.50</td></tr>\n<tr><td>01/01/2025</td><td>37,416</td><td>35,784,623,515,089.50</td></tr>\n<tr><td>01/02/2025</td><td>76,775</td><td>62,249,687,551,093.90</td></tr>\n<tr><td>01/03/2025</td><td>36,641</td><td>43,249,874,203,394.40</td></tr>\n<tr><td>01/04/2025</td><td>123,520</td><td>204,887,300,555,040.00</td></tr>\n<tr><td>01/05/2025</td><td>37,659</td><td>32,459,957,330,942.50</td></tr>\n<tr><td>01/06/2025</td><td>32,729</td><td>33,663,045,733,794.10</td></tr>\n<tr><td>01/07/2025</td><td>37,166</td><td>44,560,669,883,834.80</td></tr>\n<tr><td>01/08/2025</td><td>30,761</td><td>37,992,130,782,585.90</td></tr>\n<tr><td>01/09/2025</td><td>33,712</td><td>33,150,523,859,081.60</td></tr>\n<tr><td>01/10/2025</td><td>58,473</td><td>113,414,631,429,487.00</td></tr>\n<tr><td>01/11/2025</td><td>50,831</td><td>101,283,282,674,530.00</td></tr>\n<tr><td>01/12/2025</td><td>60,089</td><td>101,327,685,509,114.00</td></tr>\n<tr><td>01/01/2026</td><td>64,782</td><td>52,451,546,516,073.10</td></tr>\n</table></div>\n\t<br><br>",
+"toc": [
+{
+"level": 3,
+"id": "volume-value",
+"text": "(Volume & Value)"
+}
+]
+}

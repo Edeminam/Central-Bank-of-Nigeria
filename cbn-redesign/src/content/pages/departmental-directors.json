@@ -1,0 +1,315 @@
+{
+"id": "departmental-directors",
+"title": "Departmental Directors",
+"subtitle": "a trusted and respected Central Bank promoting confidence in the economy",
+"cbn": "/AboutCBN/TheListDirectors.html",
+"kind": "people",
+"html": "",
+"toc": [],
+"groups": [
+{
+"title": "Governor's Directorate",
+"people": [
+{
+"name": "Dr. Paul Oluikpe",
+"title": "Coordinator, Development Finance Advisory",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Dr. Polycarp Ishaku Mikloda",
+"title": "Coordinator, Special Duties",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Mr. Michael Chukwuemeka Akuka",
+"title": "Director, Corporate Communications and Investor Relations Department",
+"from": "Friday, September 25, 2026",
+"to": "",
+"notes": "",
+"image": "/assets/pages/5ea65d35553d.jpg",
+"bio": ""
+},
+{
+"name": "Mr. Olubunmi Adeniyi Ayodele-Oni",
+"title": "Coordinator, Compliance",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Mrs. Chika Okey-Nwangwu",
+"title": "Director, Internal Audit",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/99309c14624a.jpg",
+"bio": ""
+},
+{
+"name": "Mrs. Monsurat Modesola Vincent, MBA, FCA, FCIB",
+"title": "Director, Strategy & Innovation Management",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/b3cdb2770af3.jpg",
+"bio": ""
+},
+{
+"name": "Rashida Jumoke Monguno",
+"title": "Director, Corporate Secretariat",
+"from": "Friday, June 23, 2023",
+"to": "",
+"notes": "",
+"image": "/assets/pages/addb92ce71d8.jpg",
+"bio": ""
+}
+]
+},
+{
+"title": "Corporate Services Directorate",
+"people": [
+{
+"name": "Dr. Adenike Olubunmi Ojumu",
+"title": "Director, Medical Services",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/eefc7821c067.jpg",
+"bio": ""
+},
+{
+"name": "Mr. Hakeem Olusegun Odumosu",
+"title": "Director, Security Services",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Mr. Kayode Olanrewaju Makinde",
+"title": "Director, Procurement and Support Services",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/fce7f87d2a17.jpg",
+"bio": ""
+},
+{
+"name": "Mrs Hakama Sidi Ali",
+"title": "Director, Stakeholder Engagement and Institutional Relations Department",
+"from": "Friday, September 25, 2026",
+"to": "",
+"notes": "",
+"image": "/assets/pages/4fb2479dc20a.jpg",
+"bio": ""
+},
+{
+"name": "Mrs. Aisha A. Isa-Olatinwo",
+"title": "Director, Human Resources Management",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/77f23f396983.jpg",
+"bio": ""
+},
+{
+"name": "Mrs. Ofure Yvonne Alika",
+"title": "Coordinator, Legal Services",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+}
+]
+},
+{
+"title": "Economic Policy Directorate",
+"people": [
+{
+"name": "Aderinola Shonekan",
+"title": "Director, Trade and Exchange",
+"from": "Friday, November 24, 2023",
+"to": "",
+"notes": "",
+"image": "/assets/pages/4b64b6506405.jpg",
+"bio": ""
+},
+{
+"name": "Dr. Musa Nakorji",
+"title": "Director, Research",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/9b7198787f14.jpg",
+"bio": ""
+},
+{
+"name": "Dr. Usman Moses Okpanachi",
+"title": "Director, Statistics",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/5f1f2095cb15.jpg",
+"bio": ""
+},
+{
+"name": "Dr. Victor Ugbem Oboh",
+"title": "Director, Monetary Policy Department",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/0c4a62d63bae.jpg",
+"bio": ""
+},
+{
+"name": "Jimoh, Musa Itopa",
+"title": "Director, Payments System Policy",
+"from": "Friday, November 24, 2023",
+"to": "",
+"notes": "",
+"image": "/assets/pages/fc02f94769a8.jpg",
+"bio": ""
+},
+{
+"name": "Mr. Okechukwu Umeano",
+"title": "Coordinator, Financial Market",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Mujtaba Muhammed Farouk",
+"title": "Director, Reserve Management",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/c0cae70f8561.jpg",
+"bio": ""
+}
+]
+},
+{
+"title": "Financial System Stability Directorate",
+"people": [
+{
+"name": "Dr. Olubukola Akinniyi Akinwunmi",
+"title": "Director, Banking Supervision",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/862dfaea001b.jpg",
+"bio": ""
+},
+{
+"name": "Dr. Rakiya Opemi Yusuf",
+"title": "Director, Payments System Supervision",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/ccf355c041db.jpg",
+"bio": ""
+},
+{
+"name": "Mr. Ali Baba Mairami",
+"title": "Coordinator, Development and Finance Institutions Supervision",
+"from": "Friday, December 12, 2025",
+"to": "",
+"notes": "",
+"image": null,
+"bio": ""
+},
+{
+"name": "Mr. Damina Maren Makut",
+"title": "Director, Consumer Protection and Financial Inclusion",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/27abfef105d1.jpg",
+"bio": ""
+},
+{
+"name": "Mr. Mohammed-Jamiu Olayemi Solaja",
+"title": "Director, Other Financial Institutions Supervision",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/f054ed44fc16.jpg",
+"bio": ""
+},
+{
+"name": "Mrs. Rita Ijeoma Sike",
+"title": "Director, Financial Policy and Regulation",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/f16a3a7c4b29.jpg",
+"bio": ""
+}
+]
+},
+{
+"title": "Operations Directorate",
+"people": [
+{
+"name": "Dr. Adetona Sikiru Adedeji",
+"title": "Director, Currency Operations and Branch Management",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/69524fabd799.jpg",
+"bio": ""
+},
+{
+"name": "Dr. Blaise Ijebor",
+"title": "Director, Risk Management",
+"from": "Thursday, July 1, 2021",
+"to": "",
+"notes": "",
+"image": "/assets/pages/425c00940fee.jpg",
+"bio": ""
+},
+{
+"name": "Mallam Hamisu Abdullahi",
+"title": "Director, Banking Services",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/d52fb9634d7f.jpg",
+"bio": ""
+},
+{
+"name": "Mrs. Omoyemen Avbasowamen Jide-Samuel",
+"title": "Director, Information Technology",
+"from": "Monday, March 3, 2025",
+"to": "",
+"notes": "",
+"image": "/assets/pages/df45f2bf9271.jpg",
+"bio": ""
+},
+{
+"name": "Rabiu Musa",
+"title": "Director, Finance",
+"from": "Saturday, July 15, 2023",
+"to": "",
+"notes": "",
+"image": "/assets/pages/78945169d6ce.jpg",
+"bio": ""
+}
+]
+}
+]
+}

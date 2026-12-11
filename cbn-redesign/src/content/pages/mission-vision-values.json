@@ -1,0 +1,25 @@
+{
+"id": "mission-vision-values",
+"title": "Mission, Vision & Core Values",
+"subtitle": "to be a trusted and respected Central Bank promoting confidence in the economy",
+"cbn": "/AboutCBN/Mission.html",
+"kind": "article",
+"html": "<h2 id=\"mission\">Mission</h2>\n    <blockquote><strong><em>“To ENSURE  monetary, price and financial system stability as a catalyst for inclusive  growth and sustainable economic development”.</em></strong></blockquote>\n    <p>Our mission is anchored in the Bank’s mandate and depicts a sense of direction for the Central Bank of Nigeria.</p>\n    <h2 id=\"vision\">Vision</h2>\n    <blockquote><strong><em>“To be a trusted and respected Central Bank promoting confidence in the economy”.</em></strong></blockquote>\n    <p>Our vision is an articulation of a desirable positioning. The Bank shall embody the principles of strong governance and effective monetary policy based on transparency, accountability, and integrity.</p>\n\t <h2 id=\"core-values\">Core Values</h2>\n    <blockquote><strong><em>“Integrity, Meritocracy, Professionalism, Accountability, Courage, Tenacity”</em></strong> resulting in the acronym: <strong><em>I.M.P.A.C.T.</em></strong></blockquote>",
+"toc": [
+{
+"level": 2,
+"id": "mission",
+"text": "Mission"
+},
+{
+"level": 2,
+"id": "vision",
+"text": "Vision"
+},
+{
+"level": 2,
+"id": "core-values",
+"text": "Core Values"
+}
+]
+}

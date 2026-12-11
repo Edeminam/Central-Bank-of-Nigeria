@@ -1,0 +1,12 @@
+{
+"id": "external-reserves-faqs",
+"title": "External Reserves Management FAQs",
+"subtitle": "",
+"cbn": "/intops/ExtReservesFAQs.html",
+"kind": "faqs",
+"html": "<h3 id=\"external-reserves\">External Reserves</h3>\n\t\t\t    <p>\n\t\t\t\tExternal Reserves, (also called International Reserves, Foreign Reserves or Foreign Exchange Reserves) are defined by the IMF in its Balance of Payments Manual, 5th edition (BPM5) as <strong><em>&quot;those external assets that are readily available to and controlled by monetary authorities for direct financing of payments imbalances, for indirectly regulating the magnitudes of such imbalances through intervention in exchange markets to affect the currency exchange rate, and/or for other purposes.&quot;</em></strong>\n\t\t\t    </p>\n\t\t\t    ",
+"toc": [],
+"api": "GetFAQsByCategory/External%20Reserves",
+"series": null,
+"snapshot": "api-getfaqsbycategory-external-20reserves"
+}
