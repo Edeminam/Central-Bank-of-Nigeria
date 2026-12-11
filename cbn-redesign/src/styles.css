@@ -1707,3 +1707,55 @@ button.cal-day:hover, .cal-day.is-focus { filter: brightness(1.12); transform: s
   .mpc-meet__date { width: fit-content; }
   .cal-day { aspect-ratio: auto; height: 34px; font-size: .8rem; }
 }
+
+/* =====================================================================
+   THE NAIRA inside the section shell
+   ===================================================================== */
+.shell .feature-image { aspect-ratio: 16 / 7; border-radius: 20px; }
+.shell .doc-layout__main > section[aria-labelledby="timeline-title"] .section__title { margin-bottom: 0; }
+
+/* One-sided timeline: years on a single rail, cards to the right */
+@media (min-width: 761px) {
+  .shell .timeline { --yr: 150px; --gap: 2.5rem; margin-top: 2rem; }
+  .shell .timeline::before, .shell .timeline::after { left: calc(var(--yr) + var(--gap) / 2); }
+  .shell .timeline__item { grid-template-columns: var(--yr) minmax(0, 1fr); gap: var(--gap); padding-block: .6rem; }
+  .shell .timeline__item::before { left: calc(var(--yr) + var(--gap) / 2); top: 1.75rem; }
+  .shell .timeline__year, .shell .timeline__item:nth-child(even) .timeline__year { order: 0; text-align: right; padding-top: .95rem; font-size: clamp(1.25rem, 1.9vw, 1.6rem); letter-spacing: -.02em; white-space: nowrap; }
+  .shell .timeline__item:nth-child(even) .timeline__card { order: 1; }
+  .shell .timeline__card { padding: 1.15rem 1.4rem; }
+  /* artifact becomes a soft engraving inside the right of the card */
+  .shell .timeline__item.has-artifact .timeline__card { padding-right: 170px; min-height: 140px; }
+  .shell .artifact, .shell .timeline__item:nth-child(odd) .artifact, .shell .timeline__item:nth-child(even) .artifact { left: auto; right: 1.4rem; top: 50%; z-index: 2; width: 130px; max-width: none; align-items: center; translate: 0 -50%; }
+  .shell .artifact svg { height: calc(var(--art-h, 120px) * .72); max-width: 130px; }
+  .shell .artifact figcaption { max-width: 130px; font-size: .56rem; line-height: 1.4; letter-spacing: .1em; text-align: center; white-space: normal; }
+}
+
+/* Banknote grid: three columns fit the content column */
+.shell .naira-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.shell .naira-card__body { padding: .95rem 1.05rem 1.1rem; }
+.shell .naira-card__value { font-size: clamp(1.3rem, 1.8vw, 1.6rem); }
+.shell .naira-card--feature .naira-card__value { font-size: clamp(2rem, 3.2vw, 2.7rem); }
+.shell .naira-card__row { flex-wrap: wrap; row-gap: .15rem; }
+.shell .naira-card__words { font-size: .68rem; letter-spacing: .1em; }
+.shell .naira-card__portrait { font-size: .9rem; }
+.shell .naira-gallery__head { margin-bottom: 1.75rem; }
+.shell .naira-gallery__title { font-size: clamp(1.7rem, 3vw, 2.3rem); }
+@media (max-width: 1100px) {
+  .shell .naira-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shell .naira-card--feature { grid-row: auto; }
+  .shell .naira-card--feature .naira-card__media { aspect-ratio: 16 / 9; min-height: 0; flex: none; }
+}
+@media (max-width: 600px) {
+  .shell .naira-grid { grid-template-columns: minmax(0, 1fr); }
+  .shell .naira-card--feature { grid-column: auto; }
+}
+
+/* eNaira + Clean Notes: two matching cards */
+.naira-extra__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: stretch; }
+.naira-extra__card { padding: clamp(1.4rem, 3vw, 2rem); border-radius: 20px; background: #fff; border: 1px solid var(--cbn-line); box-shadow: 0 16px 36px -30px rgb(0 52 31 / 45%); }
+.naira-extra__card .section__title { font-size: clamp(1.45rem, 2.4vw, 1.85rem); margin-bottom: .75rem; }
+.naira-extra__card .lead { font-size: 1.05rem; }
+.naira-extra__card p:last-child { margin-bottom: 0; }
+.naira-extra__card--care { background: linear-gradient(180deg, #fff, var(--cbn-gold-soft, #fbf6ea)); }
+.naira-extra__card .care-list li { font-size: .95rem; }
+@media (max-width: 900px) { .naira-extra__grid { grid-template-columns: minmax(0, 1fr); } }

@@ -82,15 +82,15 @@ export default function Currency() {
 
       <NoteGallery />
 
-      <section className="section" aria-labelledby="enaira-title">
-        <div className="nds-container two-col">
-          <div>
+      <section className="section naira-extra" aria-labelledby="enaira-title">
+        <div className="nds-container naira-extra__grid">
+          <div className="naira-extra__card">
             <p className="eyebrow">Digital currency</p>
             <h2 id="enaira-title" className="section__title">The eNaira</h2>
             <p className="lead">Launched on 25 October 2021, the eNaira is the digital form of the Naira, issued and backed by the CBN.</p>
             <p>It holds the same value as cash; ₦1 in eNaira equals ₦1 in notes and is part of the Bank’s work to widen financial inclusion and make payments cheaper and faster.</p>
           </div>
-          <div>
+          <div className="naira-extra__card naira-extra__card--care">
             <p className="eyebrow">Clean Notes Policy</p>
             <h2 className="section__title">Caring for the Naira</h2>
             <ul className="care-list">
