@@ -11,13 +11,17 @@ import MissionValues from '../components/info/MissionValues'
 import Organogram from '../components/info/Organogram'
 import MpcCalendar from '../components/info/MpcCalendar'
 import EnairaPage from '../components/info/EnairaPage'
+import RtgsStats from '../components/info/RtgsStats'
+import ChequePrinters from '../components/info/ChequePrinters'
 
 /** Pages with a bespoke design (same words, richer layout). */
-const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram, 'calendar-of-meetings': MpcCalendar, enaira: EnairaPage }
+const BESPOKE: Record<string, () => JSX.Element> = { 'mission-vision-values': MissionValues, organogram: Organogram, 'calendar-of-meetings': MpcCalendar, enaira: EnairaPage, 'rtgs-statistics': RtgsStats, 'accredited-cheque-printers': ChequePrinters }
 /** Bespoke pages that need the full width (section menu folds into a button). */
 const FULL = new Set(['organogram'])
 /** Page-specific intro lines where the CBN page has none. */
 const PAGE_LEAD: Record<string, string> = {
+  'rtgs-statistics': 'Monthly volume and value of wholesale payments settled through the CBN’s Real Time Gross Settlement (RTGS) system.',
+  'accredited-cheque-printers': 'Firms and banks accredited by the CBN to print and personalise cheques in Nigeria.',
   enaira: 'The digital form of the Naira, issued by the Central Bank of Nigeria.',
   'calendar-of-meetings': 'When the Monetary Policy Committee meets this year. Each meeting runs over two days.',
 }

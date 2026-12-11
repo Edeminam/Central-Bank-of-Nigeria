@@ -210,7 +210,7 @@ export function StackedBars({ rows, series, format, label, height = 300 }: { row
               <strong>{format(r.values[s.key] || 0)}</strong> {s.label}
             </span>
           ))}
-          <span className="chart__tip-row chart__tip-total"><strong>{format(geo.totals[idx])}</strong> Total</span>
+          {series.length > 1 && <span className="chart__tip-row chart__tip-total"><strong>{format(geo.totals[idx])}</strong> Total</span>}
         </div>
       )}
     </div>
