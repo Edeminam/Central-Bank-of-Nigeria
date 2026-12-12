@@ -45,17 +45,17 @@ export function loadSnapshot<T>(name: string): Promise<T[] | null> {
 }
 
 export function usePageDoc(id: string | undefined) {
-  const [doc, setDoc] = useState<PageDoc | null>(null)
+  // Each loaded page is tagged with its id, so a page for a previous id is never shown.
+  const [loaded, setLoaded] = useState<{ id: string; doc: PageDoc } | null>(null)
   useEffect(() => {
     let live = true
-    setDoc(null)
     const load = id && pageModules[`./pages/${id}.json`]
-    if (load) load().then((d) => live && setDoc(d))
+    if (id && load) load().then((d) => live && setLoaded({ id, doc: d }))
     return () => {
       live = false
     }
   }, [id])
-  return doc
+  return loaded && loaded.id === id ? loaded.doc : null
 }
 
 /**
@@ -63,18 +63,19 @@ export function usePageDoc(id: string | undefined) {
  * immediate and fallback value. `live` reports whether the newest data came from the API.
  */
 export function useLiveList<T>(api: string | undefined, snapshot: string | undefined) {
-  const [state, setState] = useState<{ rows: T[] | null; live: boolean }>({ rows: null, live: false })
+  const key = `${api}|${snapshot}`
+  // Rows are tagged with the source they came from, so a previous list is never shown.
+  const [state, setState] = useState<{ key: string; rows: T[] | null; live: boolean }>({ key, rows: null, live: false })
   useEffect(() => {
     let alive = true
     const ctrl = new AbortController()
-    setState({ rows: null, live: false })
     const snap = snapshot && dataModules[`./data/${snapshot}.json`]
-    if (snap) snap().then((rows) => alive && setState((s) => (s.live ? s : { rows: rows as T[], live: false })))
+    if (snap) snap().then((rows) => alive && setState((s) => (s.key === key && s.live ? s : { key, rows: rows as T[], live: false })))
     if (api) {
       fetch(`/api/${api}`, { signal: ctrl.signal, headers: { Accept: 'application/json' } })
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((json) => {
-          if (alive && Array.isArray(json) && json.length) setState({ rows: json as T[], live: true })
+          if (alive && Array.isArray(json) && json.length) setState({ key, rows: json as T[], live: true })
         })
         .catch(() => {})
     }
@@ -82,8 +83,8 @@ export function useLiveList<T>(api: string | undefined, snapshot: string | undef
       alive = false
       ctrl.abort()
     }
-  }, [api, snapshot])
-  return state
+  }, [api, snapshot, key])
+  return state.key === key ? { rows: state.rows, live: state.live } : { rows: null, live: false }
 }
 
 /** dd/mm/yyyy -> Date */

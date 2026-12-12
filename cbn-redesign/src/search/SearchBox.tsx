@@ -1,7 +1,7 @@
-import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type RefObject } from 'react'
+import { useEffect, useId, useMemo, useState, type KeyboardEvent, type RefObject } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowRight, Search } from '../components/Icons'
-import { excerpt, highlight, loadIndex, search, TYPE_LABEL, type Entry, type Result } from './index'
+import { excerpt, highlight, loadIndex, QUICK_SEARCHES, search, TYPE_LABEL, type Entry, type Result } from './index'
 
 const TYPE_TAG: Record<Result['type'], string> = {
   page: 'Page',
@@ -19,8 +19,6 @@ export function Marked({ text, q }: { text: string; q: string }) {
     </>
   )
 }
-
-export const QUICK_SEARCHES = ['Monetary Policy Rate', 'eNaira', 'Exchange rate', 'Circulars', 'BVN', 'Branches']
 
 /** Mix result types so the dropdown shows the best page, FAQ and document, not eight of one kind. */
 function topMix(results: Result[], n: number) {
@@ -57,7 +55,12 @@ export default function SearchBox({ open, inputRef, onDone }: { open: boolean; i
 
   const all = useMemo(() => (index && term ? search(index, term) : []), [index, term])
   const shown = useMemo(() => topMix(all, 7), [all])
-  useEffect(() => setActive(-1), [term])
+  // a new search term starts with nothing highlighted
+  const [activeFor, setActiveFor] = useState(term)
+  if (activeFor !== term) {
+    setActiveFor(term)
+    setActive(-1)
+  }
 
   const listId = `${id}-list`
   const go = (to: string) => {

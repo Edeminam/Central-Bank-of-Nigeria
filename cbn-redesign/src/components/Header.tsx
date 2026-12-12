@@ -110,11 +110,17 @@ export default function Header() {
   }, [])
 
   // Close everything on navigation
-  useEffect(() => {
-    closeAll()
+  const [navAt, setNavAt] = useState(pathname)
+  if (navAt !== pathname) {
+    setNavAt(pathname)
+    setOpenKey(null)
     setMobileOpen(false)
     setSearchOpen(false)
-  }, [pathname, closeAll])
+  }
+  useEffect(() => {
+    window.clearTimeout(openTimer.current)
+    window.clearTimeout(closeTimer.current)
+  }, [pathname])
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''

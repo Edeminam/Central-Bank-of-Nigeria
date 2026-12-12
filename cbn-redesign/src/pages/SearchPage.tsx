@@ -2,8 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import { ArrowRight, Search } from '../components/Icons'
-import { excerpt, loadIndex, search, TYPE_LABEL, type Entry, type ResultType } from '../search'
-import { Marked, QUICK_SEARCHES } from '../search/SearchBox'
+import { excerpt, loadIndex, QUICK_SEARCHES, search, TYPE_LABEL, type Entry, type ResultType } from '../search'
+import { Marked } from '../search/SearchBox'
 
 const ORDER: ResultType[] = ['page', 'section', 'faq', 'document', 'person', 'branch']
 const PAGE = 15
@@ -20,8 +20,13 @@ export default function SearchPage() {
   useEffect(() => {
     loadIndex().then(setIndex)
   }, [])
-  useEffect(() => setDraft(q), [q])
-  useEffect(() => setShown(PAGE), [q, type])
+  // a new search (or filter) from the address resets the box and the paging
+  const [seen, setSeen] = useState(`${q}|${type}`)
+  if (seen !== `${q}|${type}`) {
+    setSeen(`${q}|${type}`)
+    setDraft(q)
+    setShown(PAGE)
+  }
   useEffect(() => {
     if (!q) inputRef.current?.focus()
   }, [q])

@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useId, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useCallback, useEffect, useId, useRef, useState, type FormEvent, type KeyboardEvent, type MouseEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { useIndicators, type Indicator } from '../../data/useCbnData'
 import { answer, WELCOME, type Reply } from './engine'
 import { prefersReducedMotion } from '../../motion'
@@ -63,7 +63,6 @@ export default function Assistant() {
   const launcherRef = useRef<HTMLButtonElement>(null)
   const panelRef = useRef<HTMLElement>(null)
   const panelId = useId()
-  const { pathname } = useLocation()
   const setIndicators = useCallback((i: Indicator[]) => {
     indicators.current = i
   }, [])
@@ -75,17 +74,21 @@ export default function Assistant() {
   useEffect(() => {
     document.documentElement.classList.toggle('assistant-open', open)
     if (open) {
-      setUsed(true)
       // On touch screens, focus the panel rather than the field so the keyboard doesn't cover the conversation.
       const touch = window.matchMedia('(pointer: coarse)').matches
       requestAnimationFrame(() => (touch ? panelRef.current : inputRef.current)?.focus({ preventScroll: true }))
     }
   }, [open])
 
-  // On phones the panel covers the page: close it when a link inside navigates away.
-  useEffect(() => {
-    if (window.matchMedia('(max-width: 640px)').matches) setOpen(false)
-  }, [pathname])
+  const openPanel = () => {
+    setUsed(true)
+    setOpen(true)
+  }
+  // On phones and short screens the panel covers the page: close it when a link inside is followed.
+  const onPanelClick = (e: MouseEvent<HTMLElement>) => {
+    const link = (e.target as HTMLElement).closest('a[href]')
+    if (link && !link.getAttribute('href')!.startsWith('http') && window.matchMedia('(max-width: 640px), (max-height: 520px)').matches) setOpen(false)
+  }
 
   useEffect(() => {
     const log = logRef.current
@@ -216,6 +219,7 @@ export default function Assistant() {
         aria-labelledby={`${panelId}-title`}
         hidden={!open}
         onKeyDown={(e) => e.key === 'Escape' && close()}
+        onClick={onPanelClick}
       >
         <header className="cba-head">
           <span className="cba-head__crest"><img src="/assets/cbn-logo.png" alt="" width="30" height="32" /></span>
@@ -277,7 +281,7 @@ export default function Assistant() {
         aria-expanded={open}
         aria-controls={panelId}
         aria-label={open ? 'Close the CBN Assistant' : 'Open the CBN Assistant'}
-        onClick={() => (open ? close() : setOpen(true))}
+        onClick={() => (open ? close() : openPanel())}
       >
         <span className="cba-launcher__icon">{open ? <CloseIcon /> : <ChatIcon />}</span>
         <span className="cba-launcher__label">Ask CBN</span>

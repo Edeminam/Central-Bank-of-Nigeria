@@ -1,26 +1,14 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { cbnUrl } from '../../data/content'
-import { mainNav, type NavGroup, type NavLeaf, type NavSection } from '../../data/navigation'
+import { locateRoute } from '../../data/locateRoute'
+import { type NavGroup, type NavLeaf, type NavSection } from '../../data/navigation'
 import { ArrowLeft, ArrowRight, ArrowUpRight } from '../Icons'
 
 /**
  * The section layout shared by every page in the main menu: the section's pages down the
  * left (a fold-out button on small screens), the page in the middle, Previous / Next below.
  */
-
-/** Where a route sits in the menu, preferring the given section when a page is listed twice. */
-export function locateRoute(route: string, sectionKey?: string) {
-  const sections = mainNav.filter((i): i is { type: 'menu' } & NavSection => i.type === 'menu')
-  const own = sections.find((s) => s.key === sectionKey)
-  const order = own ? [own, ...sections.filter((s) => s !== own)] : sections
-  for (const s of order) {
-    for (const g of [s.primary, ...s.secondary]) {
-      if (g.items.some((i) => i.to === route)) return { section: s, group: g }
-    }
-  }
-  return own ? { section: own, group: own.primary } : null
-}
 
 export function SideLink({ item, active }: { item: NavLeaf; active: boolean }) {
   if (item.to) {
@@ -41,7 +29,11 @@ export function SideLink({ item, active }: { item: NavLeaf; active: boolean }) {
 export function SideNav({ section, group, route }: { section: NavSection; group: NavGroup; route: string }) {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
-  useEffect(() => setOpen(false), [pathname])
+  const [at, setAt] = useState(pathname)
+  if (at !== pathname) {
+    setAt(pathname)
+    setOpen(false)
+  }
   const others = [section.primary, ...section.secondary].filter((g) => g !== group)
   const firstLink = (g: NavGroup) => g.items.find((i) => i.to)?.to
   const unique = (items: NavLeaf[]) => items.filter((it, i, a) => a.findIndex((x) => (x.to ?? x.href) === (it.to ?? it.href)) === i)

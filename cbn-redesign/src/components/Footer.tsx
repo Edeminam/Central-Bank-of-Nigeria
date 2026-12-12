@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { cbnUrl, contact, primaryNav } from '../data/content'
 
+const YEAR = new Date().getFullYear()
+
 export default function Footer() {
   return (
     <footer className="site-footer">
@@ -39,7 +41,7 @@ export default function Footer() {
       </div>
 
       <div className="nds-container site-footer__bottom">
-        <p>© {new Date().getFullYear()} Central Bank of Nigeria. All rights reserved.</p>
+        <p>© {YEAR} Central Bank of Nigeria. All rights reserved.</p>
         <ul className="social">
           {contact.social.map((s) => (<li key={s.label}><a href={s.href} rel="noopener noreferrer" target="_blank">{s.label}</a></li>))}
         </ul>

@@ -56,8 +56,12 @@ function useFilterQuery(): [string, (v: string) => void] {
   const [params] = useSearchParams()
   const fromUrl = params.get('q') ?? ''
   const [q, setQ] = useState(fromUrl)
-  useEffect(() => {
+  const [seen, setSeen] = useState(fromUrl)
+  if (seen !== fromUrl) {
+    setSeen(fromUrl)
     setQ(fromUrl)
+  }
+  useEffect(() => {
     if (!fromUrl) return
     const t = window.setTimeout(() => {
       const el = document.querySelector('.finder')
@@ -81,7 +85,11 @@ export function LibraryView({ doc }: { doc: PageDoc }) {
   const [year, setYear] = useState('all')
   const [order, setOrder] = useState<'new' | 'old'>('new')
   const [shown, setShown] = useState(20)
-  useEffect(() => setShown(20), [q, year, order])
+  const [filters, setFilters] = useState(`${q}|${year}|${order}`)
+  if (filters !== `${q}|${year}|${order}`) {
+    setFilters(`${q}|${year}|${order}`)
+    setShown(20)
+  }
 
   const items = useMemo(
     () =>

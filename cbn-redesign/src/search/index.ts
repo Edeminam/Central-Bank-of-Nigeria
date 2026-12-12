@@ -6,6 +6,8 @@
 import { loadPageDoc, loadSnapshot, registry, type PageDoc } from '../content'
 import { mainNav } from '../data/navigation'
 
+export const QUICK_SEARCHES = ['Monetary Policy Rate', 'eNaira', 'Exchange rate', 'Circulars', 'BVN', 'Branches']
+
 export type ResultType = 'page' | 'section' | 'faq' | 'document' | 'person' | 'branch'
 
 export type Entry = {

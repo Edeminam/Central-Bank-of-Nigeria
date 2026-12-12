@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useState, type JSX } from 'react'
+import { useEffect, useState, type JSX } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { byRoute, usePageDoc, type PageDoc, type RegistryEntry } from '../content'
 import { cbnUrl } from '../data/content'
-import { mainNav, type NavSection } from '../data/navigation'
+import { locateRoute } from '../data/locateRoute'
 import { ArrowUpRight } from '../components/Icons'
 import { ArticleBody, AudioView, BranchesView, FaqView, LibraryView, PeopleView, SeriesView, SitemapView } from '../components/info/Views'
 import NotFound from './NotFound'
@@ -50,18 +50,7 @@ const KIND_LABEL: Record<string, string> = {
 
 /** The page's section and menu group, preferring the section it was imported under. */
 function useContext(entry: RegistryEntry | undefined) {
-  return useMemo(() => {
-    if (!entry) return null
-    const sections = mainNav.filter((i): i is { type: 'menu' } & NavSection => i.type === 'menu')
-    const own = sections.find((s) => s.key === SECTION_KEY[entry.section])
-    const order = own ? [own, ...sections.filter((s) => s !== own)] : sections
-    for (const s of order) {
-      for (const g of [s.primary, ...s.secondary]) {
-        if (g.items.some((i) => i.to === entry.route)) return { section: s, group: g }
-      }
-    }
-    return own ? { section: own, group: own.primary } : null
-  }, [entry])
+  return entry ? locateRoute(entry.route, SECTION_KEY[entry.section]) : null
 }
 
 function Toc({ items }: { items: PageDoc['toc'] }) {
