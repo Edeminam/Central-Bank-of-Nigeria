@@ -125,12 +125,35 @@ export default function Header() {
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''
     document.documentElement.classList.toggle('nav-open', mobileOpen)
-    if (mobileOpen) {
-      // Open the menu exactly under the header, whatever height the official strip wraps to.
-      const bottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom
-      if (bottom) document.documentElement.style.setProperty('--nav-top', `${Math.round(bottom)}px`)
+    if (!mobileOpen) return
+    // Open the menu exactly under the header, whatever height the official strip wraps to,
+    // and keep it there when the screen is resized or rotated while the menu is open.
+    const header = document.querySelector<HTMLElement>('.site-header')
+    if (!header) return
+    const place = () => {
+      const bottom = header.getBoundingClientRect().bottom
+      document.documentElement.style.setProperty('--nav-top', `${Math.round(Math.max(bottom, 0))}px`)
+    }
+    place()
+    const ro = new ResizeObserver(place)
+    ro.observe(header)
+    window.addEventListener('resize', place)
+    return () => {
+      ro.disconnect()
+      window.removeEventListener('resize', place)
     }
   }, [mobileOpen])
+
+  // The phone menu only exists below the desktop breakpoint: close it when the screen grows past it,
+  // so it is never left "open" but invisible (which locked scrolling and made the next tap close it).
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 1100px)')
+    const onChange = () => {
+      if (!mq.matches) setMobileOpen(false)
+    }
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
 
   // Escape closes; clicking outside closes
   useEffect(() => {
