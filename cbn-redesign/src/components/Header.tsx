@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { cbnUrl } from '../data/content'
 import { mainNav, type NavFeature, type NavGroup, type NavLeaf, type NavSection } from '../data/navigation'
@@ -101,11 +101,13 @@ export default function Header() {
   const closeTimer = useRef<number | undefined>(undefined)
   const triggers = useRef<Record<string, HTMLButtonElement | null>>({})
   const navRef = useRef<HTMLElement>(null)
+  const pinned = useRef(false)
   const searchInput = useRef<HTMLInputElement>(null)
 
   const closeAll = useCallback(() => {
     window.clearTimeout(openTimer.current)
     window.clearTimeout(closeTimer.current)
+    pinned.current = false
     setOpenKey(null)
   }, [])
 
@@ -166,7 +168,7 @@ export default function Header() {
       setMobileOpen(false)
       setSearchOpen(false)
     }
-    const onDown = (e: PointerEvent) => {
+    const onDown = (e: globalThis.PointerEvent) => {
       if (openKey && navRef.current && !navRef.current.contains(e.target as Node)) closeAll()
     }
     window.addEventListener('keydown', onKey)
@@ -182,20 +184,45 @@ export default function Header() {
   }, [searchOpen])
 
   // Hover intent: a short delay to open, a slightly longer one to close
-  const hoverOpen = (key: string) => {
+  // Only a real mouse hovers: touch and pen taps also fire pointerenter, which used to open a panel
+  // just before the tap's click toggled it shut again.
+  const hoverOpen = (e: PointerEvent<HTMLElement>, key: string) => {
+    if (e.pointerType !== 'mouse') return
     window.clearTimeout(closeTimer.current)
     window.clearTimeout(openTimer.current)
-    if (openKey) setOpenKey(key)
-    else openTimer.current = window.setTimeout(() => setOpenKey(key), OPEN_DELAY)
+    if (openKey === key) return
+    const open = () => {
+      pinned.current = false
+      setOpenKey(key)
+    }
+    if (openKey) open()
+    else openTimer.current = window.setTimeout(open, OPEN_DELAY)
   }
-  const hoverClose = () => {
+  const hoverClose = (e: PointerEvent<HTMLElement>) => {
+    if (e.pointerType !== 'mouse') return
     window.clearTimeout(openTimer.current)
+    // A panel opened by a click stays open until a click outside, Escape, or another menu.
+    if (pinned.current) return
     closeTimer.current = window.setTimeout(() => setOpenKey(null), CLOSE_DELAY)
+  }
+  // Click/tap: a panel already open from hovering stays open (and is pinned) instead of closing;
+  // a second click on a pinned panel closes it.
+  const onTriggerClick = (key: string) => {
+    window.clearTimeout(openTimer.current)
+    window.clearTimeout(closeTimer.current)
+    if (openKey === key && pinned.current) {
+      pinned.current = false
+      setOpenKey(null)
+    } else {
+      pinned.current = true
+      setOpenKey(key)
+    }
   }
 
   const onTriggerKey = (e: KeyboardEvent<HTMLButtonElement>, key: string) => {
     if (e.key === 'ArrowDown') {
       e.preventDefault()
+      pinned.current = true
       setOpenKey(key)
       requestAnimationFrame(() => document.querySelector<HTMLElement>(`#${CSS.escape(`${uid}-${key}`)} a`)?.focus())
     }
@@ -222,11 +249,11 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="mainnav" aria-label="Main" ref={navRef} onMouseLeave={hoverClose}>
+        <nav className="mainnav" aria-label="Main" ref={navRef} onPointerLeave={hoverClose}>
           <ul className="mainnav__list">
             {mainNav.map((item) =>
               item.type === 'link' ? (
-                <li key={item.key} className="mainnav__item" onMouseEnter={hoverClose}>
+                <li key={item.key} className="mainnav__item" onPointerEnter={hoverClose}>
                   <NavLink to={item.to} end={item.to === '/'} className={({ isActive: a }) => 'mainnav__trigger' + (a ? ' is-active' : '')}>
                     {item.label}
                   </NavLink>
@@ -235,7 +262,7 @@ export default function Header() {
                 <li
                   key={item.key}
                   className="mainnav__item"
-                  onMouseEnter={() => hoverOpen(item.key)}
+                  onPointerEnter={(e) => hoverOpen(e, item.key)}
                   onBlur={(e) => {
                     if (!e.currentTarget.contains(e.relatedTarget as Node) && openKey === item.key) closeAll()
                   }}
@@ -246,7 +273,7 @@ export default function Header() {
                     className={'mainnav__trigger' + (isActive(item) ? ' is-active' : '') + (openKey === item.key ? ' is-open' : '')}
                     aria-expanded={openKey === item.key}
                     aria-controls={`${uid}-${item.key}`}
-                    onClick={() => setOpenKey((k) => (k === item.key ? null : item.key))}
+                    onClick={() => onTriggerClick(item.key)}
                     onKeyDown={(e) => onTriggerKey(e, item.key)}
                   >
                     {item.label}
