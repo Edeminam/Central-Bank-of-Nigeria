@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { cbnUrl } from '../../data/content'
 import { mainNav } from '../../data/navigation'
 import { parseCbnDate, useLiveList, type PageDoc, type Person } from '../../content'
@@ -48,6 +48,26 @@ function Source({ live, count, noun }: { live: boolean; count?: number; noun?: s
   )
 }
 
+/**
+ * The filter text of a list, seeded from ?q= so a search result can open the list already
+ * narrowed to the item. Scrolls the list into view when arriving that way.
+ */
+function useFilterQuery(): [string, (v: string) => void] {
+  const [params] = useSearchParams()
+  const fromUrl = params.get('q') ?? ''
+  const [q, setQ] = useState(fromUrl)
+  useEffect(() => {
+    setQ(fromUrl)
+    if (!fromUrl) return
+    const t = window.setTimeout(() => {
+      const el = document.querySelector('.finder')
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 120, behavior: 'auto' })
+    }, 350)
+    return () => window.clearTimeout(t)
+  }, [fromUrl])
+  return [q, setQ]
+}
+
 const words = (q: string) => q.toLowerCase().split(/\s+/).filter(Boolean)
 const matches = (hay: string, q: string[]) => q.every((w) => hay.includes(w))
 
@@ -57,7 +77,7 @@ type DocRow = { id: number; refNo: string; title: string; description: string; k
 
 export function LibraryView({ doc }: { doc: PageDoc }) {
   const { rows, live } = useLiveList<DocRow>(doc.api, doc.snapshot)
-  const [q, setQ] = useState('')
+  const [q, setQ] = useFilterQuery()
   const [year, setYear] = useState('all')
   const [order, setOrder] = useState<'new' | 'old'>('new')
   const [shown, setShown] = useState(20)
@@ -144,7 +164,7 @@ type FaqRow = { id: number; question: string; category: string; answer: string }
 
 export function FaqView({ doc }: { doc: PageDoc }) {
   const { rows, live } = useLiveList<FaqRow>(doc.api, doc.snapshot)
-  const [q, setQ] = useState('')
+  const [q, setQ] = useFilterQuery()
   const [cat, setCat] = useState('all')
   const items = useMemo(() => (rows ?? []).map((r) => ({ ...r, category: r.category.trim(), hay: `${r.question} ${r.answer}`.toLowerCase() })), [rows])
   const cats = useMemo(() => {
@@ -283,7 +303,7 @@ const titleCase = (s: string) => s.toLowerCase().replace(/\b([a-z])/g, (m) => m.
 
 export function BranchesView({ doc }: { doc: PageDoc }) {
   const { rows, live } = useLiveList<Branch>(doc.api, doc.snapshot)
-  const [q, setQ] = useState('')
+  const [q, setQ] = useFilterQuery()
   const list = useMemo(
     () => (rows ?? []).filter((b) => matches(`${b.branch} ${b.state} ${b.address}`.toLowerCase(), words(q))).sort((a, b) => a.branch.localeCompare(b.branch)),
     [rows, q],

@@ -261,5 +261,3 @@ export function locate(route: string) {
   return null
 }
 
-/** The CBN site search (same form target as cbn.gov.ng). */
-export const CBN_SEARCH_URL = 'https://www.cbn.gov.ng/search.html'

@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { cbnUrl } from '../data/content'
-import { CBN_SEARCH_URL, mainNav, type NavFeature, type NavGroup, type NavLeaf, type NavSection } from '../data/navigation'
+import { mainNav, type NavFeature, type NavGroup, type NavLeaf, type NavSection } from '../data/navigation'
 import { useIndicators } from '../data/useCbnData'
 import { ArrowRight, ArrowUpRight, ChevronDown, Close, Menu, Search } from './Icons'
+import SearchBox from '../search/SearchBox'
 
 const OPEN_DELAY = 90
 const CLOSE_DELAY = 180
@@ -118,6 +119,11 @@ export default function Header() {
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''
     document.documentElement.classList.toggle('nav-open', mobileOpen)
+    if (mobileOpen) {
+      // Open the menu exactly under the header, whatever height the official strip wraps to.
+      const bottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom
+      if (bottom) document.documentElement.style.setProperty('--nav-top', `${Math.round(bottom)}px`)
+    }
   }, [mobileOpen])
 
   // Escape closes; clicking outside closes
@@ -228,28 +234,29 @@ export default function Header() {
           <button
             type="button"
             className={'icon-btn' + (searchOpen ? ' is-active' : '')}
-            aria-label={searchOpen ? 'Close search' : 'Search the CBN website'}
+            aria-label={searchOpen ? 'Close search' : 'Search this website'}
             aria-expanded={searchOpen}
             aria-controls={`${uid}-search`}
-            onClick={() => setSearchOpen((s) => !s)}
+            onClick={() => {
+              setMobileOpen(false)
+              setSearchOpen((s) => !s)
+            }}
           >
             {searchOpen ? <Close /> : <Search />}
           </button>
-          <button type="button" className="menu-toggle" aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => setMobileOpen((o) => !o)}>
+          <button type="button" className="menu-toggle" aria-expanded={mobileOpen} aria-controls="mobile-nav" onClick={() => {
+            setSearchOpen(false)
+            setMobileOpen((o) => !o)
+          }}>
             {mobileOpen ? <Close /> : <Menu />}
             <span>{mobileOpen ? 'Close' : 'Menu'}</span>
           </button>
         </div>
       </div>
 
-      {/* Site search (submits to the CBN search page, as on cbn.gov.ng) */}
+      {/* Site search: results come from this website and open on this website */}
       <div id={`${uid}-search`} className={'search-bar' + (searchOpen ? ' is-open' : '')} hidden={!searchOpen}>
-        <form className="nds-container search-bar__form" action={CBN_SEARCH_URL} method="get" target="_blank" role="search">
-          <Search className="search-bar__icon" />
-          <label htmlFor={`${uid}-q`} className="sr-only">Search the CBN website</label>
-          <input ref={searchInput} id={`${uid}-q`} name="q" type="search" placeholder="Search circulars, publications, rates…" autoComplete="off" />
-          <button type="submit" className="nds-button nds-button--primary nds-button--sm">Search</button>
-        </form>
+        <SearchBox open={searchOpen} inputRef={searchInput} onDone={() => setSearchOpen(false)} />
       </div>
 
       <div className={'mega-backdrop' + (openKey ? ' is-visible' : '')} aria-hidden="true" onClick={closeAll} />

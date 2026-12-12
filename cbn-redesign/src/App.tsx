@@ -10,6 +10,7 @@ import Statistics from './pages/Statistics'
 import News from './pages/News'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
+import SearchPage from './pages/SearchPage'
 import BackToTop from './components/BackToTop'
 import Assistant from './components/assistant/Assistant'
 import { useSiteMotion } from './motion'
@@ -23,10 +24,12 @@ const titles: Record<string, string> = {
   '/statistics': 'Data & Statistics',
   '/news': 'News & Documents',
   '/contact': 'Contact',
+  '/search': 'Search',
 }
 
 export default function App() {
-  const { pathname } = useLocation()
+  const location = useLocation()
+  const { pathname, hash } = location
   useSiteMotion(pathname)
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -34,13 +37,39 @@ export default function App() {
     document.title = t ? `${t} | Central Bank of Nigeria` : 'Central Bank of Nigeria'
   }, [pathname])
 
+  // Links to a section (#heading) from search: scroll to it once the page content has loaded.
+  useEffect(() => {
+    if (!hash) return
+    const id = decodeURIComponent(hash.slice(1))
+    let tries = 0
+    const timer = window.setInterval(() => {
+      const el = document.getElementById(id)
+      if (el || ++tries > 40) {
+        window.clearInterval(timer)
+        if (el) {
+          const place = () => {
+            const top = el.getBoundingClientRect().top + window.scrollY - (document.querySelector('.site-header')?.getBoundingClientRect().height ?? 100) - 20
+            window.scrollTo({ top, behavior: 'auto' })
+          }
+          place()
+          // images and charts above may still be loading: settle the position again
+          window.setTimeout(place, 450)
+          window.setTimeout(place, 1100)
+          el.classList.add('is-target')
+          window.setTimeout(() => el.classList.remove('is-target'), 2200)
+        }
+      }
+    }, 75)
+    return () => window.clearInterval(timer)
+  }, [pathname, hash])
+
   return (
     <>
       <a href="#main" className="skip-link">Skip to main content</a>
       <Header />
       <main id="main" tabIndex={-1}>
         <div key={pathname} className="page-enter">
-        <Routes location={pathname}>
+        <Routes location={location}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/currency" element={<Currency />} />
@@ -48,6 +77,7 @@ export default function App() {
           <Route path="/statistics" element={<Statistics />} />
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/search" element={<SearchPage />} />
           <Route path="/:section/:slug" element={<InfoPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
