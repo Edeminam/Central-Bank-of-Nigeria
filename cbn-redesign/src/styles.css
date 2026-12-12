@@ -75,7 +75,8 @@ main:focus { outline: none; }
 .flag i { width: 6px; height: 12px; background: #008751; }
 .flag i:nth-child(2) { background: #fff; }
 
-.site-header { position: sticky; top: 0; z-index: 50; background: rgb(253 253 253 / 92%); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--cbn-line); }
+/* No backdrop-filter on the header itself: it would trap the fixed phone menu inside the header (the blur lives on ::before, below). */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgb(253 253 253 / 92%); border-bottom: 1px solid var(--cbn-line); }
 .site-header__bar { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: var(--header-h); }
 .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; color: var(--cbn-ink); flex-shrink: 0; }
 .brand img { width: 44px; height: auto; }
@@ -847,8 +848,8 @@ html.is-scrolled .site-header { box-shadow: 0 8px 30px color-mix(in srgb, var(--
    ===================================================================== */
 /* The translucent blur lives on a pseudo-element. A backdrop-filter on the header itself
    would trap fixed-position children (the page dimmer and the phone menu) inside it. */
-.site-header, html.is-scrolled .site-header { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
-.site-header::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgb(253 253 253 / 94%); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); transition: background-color .35s; }
+.site-header, html.is-scrolled .site-header { background: transparent; }
+.site-header::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgb(253 253 253 / 94%); backdrop-filter: saturate(1.4) blur(10px); transition: background-color .35s; }
 html.is-scrolled .site-header::before, .site-header.has-mega::before { background: rgb(253 253 253 / 98%); }
 
 .site-header__bar { gap: 1rem; }
